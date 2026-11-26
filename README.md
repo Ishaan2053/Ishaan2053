@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-11-07` [docs: shorter, reader-first README with screenshots](https://github.com/Ishaan2053/bugline/pull/74) · Ishaan2053/bugline
-- `2026-11-07` [docs: diagrams of the front desk and coder internals](https://github.com/Ishaan2053/bugline/pull/73) · Ishaan2053/bugline
-- `2026-11-07` [docs: screenshots and diagrams from the recorded run](https://github.com/Ishaan2053/bugline/pull/72) · Ishaan2053/bugline
-- `2026-11-06` [docs: fix review findings on images, CI concurrency and stale notes](https://github.com/Ishaan2053/bugline/pull/69) · Ishaan2053/bugline
-- `2026-11-06` [docs: README for judges, tighter and current](https://github.com/Ishaan2053/bugline/pull/68) · Ishaan2053/bugline
+- `2026-11-26` [SA-05: Record Postgres verification on Supabase](https://github.com/Ishaan2053/second-audience/pull/11) · Ishaan2053/second-audience
+- `2026-11-26` [SA-05: Session ledger](https://github.com/Ishaan2053/second-audience/pull/10) · Ishaan2053/second-audience
+- `2026-11-26` [SA-04: Error styles and suggestion heuristic](https://github.com/Ishaan2053/second-audience/pull/8) · Ishaan2053/second-audience
+- `2026-11-26` [SA-03: Booking domain: world, scenarios and correctness checker](https://github.com/Ishaan2053/second-audience/pull/6) · Ishaan2053/second-audience
+- `2026-11-26` [SA-02: Flagsmith setup and verification spike](https://github.com/Ishaan2053/second-audience/pull/4) · Ishaan2053/second-audience
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
