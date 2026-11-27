@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-11-26` [SA-05: Record Postgres verification on Supabase](https://github.com/Ishaan2053/second-audience/pull/11) · Ishaan2053/second-audience
-- `2026-11-26` [SA-05: Session ledger](https://github.com/Ishaan2053/second-audience/pull/10) · Ishaan2053/second-audience
-- `2026-11-26` [SA-04: Error styles and suggestion heuristic](https://github.com/Ishaan2053/second-audience/pull/8) · Ishaan2053/second-audience
-- `2026-11-26` [SA-03: Booking domain: world, scenarios and correctness checker](https://github.com/Ishaan2053/second-audience/pull/6) · Ishaan2053/second-audience
-- `2026-11-26` [SA-02: Flagsmith setup and verification spike](https://github.com/Ishaan2053/second-audience/pull/4) · Ishaan2053/second-audience
+- `2026-11-26` [SA-14: Operator: ship the decision with approval](https://github.com/Ishaan2053/second-audience/pull/31) · Ishaan2053/second-audience
+- `2026-11-26` [SA-13: Operator: propose an experiment from failure logs](https://github.com/Ishaan2053/second-audience/pull/29) · Ishaan2053/second-audience
+- `2026-11-26` [SA-12: Operator: status and report](https://github.com/Ishaan2053/second-audience/pull/27) · Ishaan2053/second-audience
+- `2026-11-26` [SA-11: Record the public deployment (v0.2.0)](https://github.com/Ishaan2053/second-audience/pull/25) · Ishaan2053/second-audience
+- `2026-11-26` [SA-11: Public deployment](https://github.com/Ishaan2053/second-audience/pull/24) · Ishaan2053/second-audience
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
