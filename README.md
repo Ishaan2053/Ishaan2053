@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
+- `2026-11-28` [SA-14c: Record the Development ship rehearsal](https://github.com/Ishaan2053/second-audience/pull/39) · Ishaan2053/second-audience
+- `2026-11-28` [SA-14b: Ship hardening and review follow-ups before SA-17](https://github.com/Ishaan2053/second-audience/pull/37) · Ishaan2053/second-audience
+- `2026-11-27` [SA-16: README, results write-up and documentation](https://github.com/Ishaan2053/second-audience/pull/35) · Ishaan2053/second-audience
+- `2026-11-27` [SA-15: Demo kit: side-by-side transcript replay](https://github.com/Ishaan2053/second-audience/pull/33) · Ishaan2053/second-audience
 - `2026-11-26` [SA-14: Operator: ship the decision with approval](https://github.com/Ishaan2053/second-audience/pull/31) · Ishaan2053/second-audience
-- `2026-11-26` [SA-13: Operator: propose an experiment from failure logs](https://github.com/Ishaan2053/second-audience/pull/29) · Ishaan2053/second-audience
-- `2026-11-26` [SA-12: Operator: status and report](https://github.com/Ishaan2053/second-audience/pull/27) · Ishaan2053/second-audience
-- `2026-11-26` [SA-11: Record the public deployment (v0.2.0)](https://github.com/Ishaan2053/second-audience/pull/25) · Ishaan2053/second-audience
-- `2026-11-26` [SA-11: Public deployment](https://github.com/Ishaan2053/second-audience/pull/24) · Ishaan2053/second-audience
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
