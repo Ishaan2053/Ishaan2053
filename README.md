@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-11-28` [SA-14c: Record the Development ship rehearsal](https://github.com/Ishaan2053/second-audience/pull/39) · Ishaan2053/second-audience
-- `2026-11-28` [SA-14b: Ship hardening and review follow-ups before SA-17](https://github.com/Ishaan2053/second-audience/pull/37) · Ishaan2053/second-audience
-- `2026-11-27` [SA-16: README, results write-up and documentation](https://github.com/Ishaan2053/second-audience/pull/35) · Ishaan2053/second-audience
-- `2026-11-27` [SA-15: Demo kit: side-by-side transcript replay](https://github.com/Ishaan2053/second-audience/pull/33) · Ishaan2053/second-audience
-- `2026-11-26` [SA-14: Operator: ship the decision with approval](https://github.com/Ishaan2053/second-audience/pull/31) · Ishaan2053/second-audience
+- `2026-11-29` [SA-17b: Project state reference, demo prep and final screenshot](https://github.com/Ishaan2053/second-audience/pull/61) · Ishaan2053/second-audience
+- `2026-11-29` [SA-22a: Audit webhook reads Flagsmith's wrapped event](https://github.com/Ishaan2053/second-audience/pull/59) · Ishaan2053/second-audience
+- `2026-11-28` [SA-17: Release hardening, final results and submission](https://github.com/Ishaan2053/second-audience/pull/51) · Ishaan2053/second-audience
+- `2026-11-28` [SA-19: Contingency: second free model provider](https://github.com/Ishaan2053/second-audience/pull/57) · Ishaan2053/second-audience
+- `2026-11-28` [SA-23: Track 04: Flagsmith Agent Skill for a disciplined experiment](https://github.com/Ishaan2053/second-audience/pull/55) · Ishaan2053/second-audience
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
