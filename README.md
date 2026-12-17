@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-11-29` [SA-17c: README and repository polish](https://github.com/Ishaan2053/second-audience/pull/63) · Ishaan2053/second-audience
-- `2026-11-29` [SA-17b: Project state reference, demo prep and final screenshot](https://github.com/Ishaan2053/second-audience/pull/61) · Ishaan2053/second-audience
-- `2026-11-29` [SA-22a: Audit webhook reads Flagsmith's wrapped event](https://github.com/Ishaan2053/second-audience/pull/59) · Ishaan2053/second-audience
-- `2026-11-28` [SA-17: Release hardening, final results and submission](https://github.com/Ishaan2053/second-audience/pull/51) · Ishaan2053/second-audience
-- `2026-11-28` [SA-19: Contingency: second free model provider](https://github.com/Ishaan2053/second-audience/pull/57) · Ishaan2053/second-audience
+- `2026-12-17` [T06: Ledger and idempotent effects](https://github.com/Ishaan2053/night-audit/pull/5) · Ishaan2053/night-audit
+- `2026-12-17` [T05: Config and \`nightaudit init\`](https://github.com/Ishaan2053/night-audit/pull/4) · Ishaan2053/night-audit
+- `2026-12-17` [T04: Run the spikes and record results](https://github.com/Ishaan2053/night-audit/pull/3) · Ishaan2053/night-audit
+- `2026-12-17` [T03: Write the two spikes](https://github.com/Ishaan2053/night-audit/pull/2) · Ishaan2053/night-audit
+- `2026-12-16` [T01: Scaffold the project](https://github.com/Ishaan2053/night-audit/pull/1) · Ishaan2053/night-audit
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
