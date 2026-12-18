@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-12-17` [T06: Ledger and idempotent effects](https://github.com/Ishaan2053/night-audit/pull/5) · Ishaan2053/night-audit
-- `2026-12-17` [T05: Config and \`nightaudit init\`](https://github.com/Ishaan2053/night-audit/pull/4) · Ishaan2053/night-audit
-- `2026-12-17` [T04: Run the spikes and record results](https://github.com/Ishaan2053/night-audit/pull/3) · Ishaan2053/night-audit
-- `2026-12-17` [T03: Write the two spikes](https://github.com/Ishaan2053/night-audit/pull/2) · Ishaan2053/night-audit
-- `2026-12-16` [T01: Scaffold the project](https://github.com/Ishaan2053/night-audit/pull/1) · Ishaan2053/night-audit
+- `2026-12-18` [T64: Demo sample repository and report notice](https://github.com/Ishaan2053/night-audit/pull/61) · Ishaan2053/night-audit
+- `2026-12-18` [T63: Hostile drill](https://github.com/Ishaan2053/night-audit/pull/60) · Ishaan2053/night-audit
+- `2026-12-18` [T62: Publish the report card](https://github.com/Ishaan2053/night-audit/pull/59) · Ishaan2053/night-audit
+- `2026-12-18` [T61: Draw the report card](https://github.com/Ishaan2053/night-audit/pull/58) · Ishaan2053/night-audit
+- `2026-12-18` [T60: Slack message with blocks](https://github.com/Ishaan2053/night-audit/pull/57) · Ishaan2053/night-audit
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
