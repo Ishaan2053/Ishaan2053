@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-12-18` [T64: Demo sample repository and report notice](https://github.com/Ishaan2053/night-audit/pull/61) · Ishaan2053/night-audit
-- `2026-12-18` [T63: Hostile drill](https://github.com/Ishaan2053/night-audit/pull/60) · Ishaan2053/night-audit
-- `2026-12-18` [T62: Publish the report card](https://github.com/Ishaan2053/night-audit/pull/59) · Ishaan2053/night-audit
-- `2026-12-18` [T61: Draw the report card](https://github.com/Ishaan2053/night-audit/pull/58) · Ishaan2053/night-audit
-- `2026-12-18` [T60: Slack message with blocks](https://github.com/Ishaan2053/night-audit/pull/57) · Ishaan2053/night-audit
+- `2026-12-19` [T92: Evaluate the agents with Omega evals](https://github.com/Ishaan2053/night-audit/pull/90) · Ishaan2053/night-audit
+- `2026-12-19` [T91: Workflow diagram and guardrails from Omega](https://github.com/Ishaan2053/night-audit/pull/89) · Ishaan2053/night-audit
+- `2026-12-19` [T90: SonarQube confirms the fixes, and security hotspots](https://github.com/Ishaan2053/night-audit/pull/88) · Ishaan2053/night-audit
+- `2026-12-19` [T89: An agent writes the repair brief after a failed gate](https://github.com/Ishaan2053/night-audit/pull/87) · Ishaan2053/night-audit
+- `2026-12-19` [T88: Spans for SonarQube, Tirion and the gate in Omega traces](https://github.com/Ishaan2053/night-audit/pull/86) · Ishaan2053/night-audit
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
