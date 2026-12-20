@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-12-19` [T92: Evaluate the agents with Omega evals](https://github.com/Ishaan2053/night-audit/pull/90) · Ishaan2053/night-audit
-- `2026-12-19` [T91: Workflow diagram and guardrails from Omega](https://github.com/Ishaan2053/night-audit/pull/89) · Ishaan2053/night-audit
-- `2026-12-19` [T90: SonarQube confirms the fixes, and security hotspots](https://github.com/Ishaan2053/night-audit/pull/88) · Ishaan2053/night-audit
-- `2026-12-19` [T89: An agent writes the repair brief after a failed gate](https://github.com/Ishaan2053/night-audit/pull/87) · Ishaan2053/night-audit
-- `2026-12-19` [T88: Spans for SonarQube, Tirion and the gate in Omega traces](https://github.com/Ishaan2053/night-audit/pull/86) · Ishaan2053/night-audit
+- `2026-12-19` [test: kill surviving mutants from 157a5f2](https://github.com/Ishaan2053/pathe/pull/3) · Ishaan2053/pathe
+- `2026-12-19` [test: kill surviving mutants from 360765a](https://github.com/Ishaan2053/pathe/pull/2) · Ishaan2053/pathe
+- `2026-12-19` [test: kill surviving mutants from 943e1b3](https://github.com/Ishaan2053/pathe/pull/1) · Ishaan2053/pathe
+- `2026-12-19` [T97: Reports say what made them](https://github.com/Ishaan2053/night-audit/pull/94) · Ishaan2053/night-audit
+- `2026-12-19` [T96: The reviewer setting says what it does](https://github.com/Ishaan2053/night-audit/pull/93) · Ishaan2053/night-audit
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
