@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-12-19` [test: kill surviving mutants from 157a5f2](https://github.com/Ishaan2053/pathe/pull/3) · Ishaan2053/pathe
-- `2026-12-19` [test: kill surviving mutants from 360765a](https://github.com/Ishaan2053/pathe/pull/2) · Ishaan2053/pathe
-- `2026-12-19` [test: kill surviving mutants from 943e1b3](https://github.com/Ishaan2053/pathe/pull/1) · Ishaan2053/pathe
-- `2026-12-19` [T97: Reports say what made them](https://github.com/Ishaan2053/night-audit/pull/94) · Ishaan2053/night-audit
-- `2026-12-19` [T96: The reviewer setting says what it does](https://github.com/Ishaan2053/night-audit/pull/93) · Ishaan2053/night-audit
+- `2026-12-21` [T102: The timeout test does not depend on the machine's speed](https://github.com/Ishaan2053/night-audit/pull/99) · Ishaan2053/night-audit
+- `2026-12-21` [T101: Replay refuses a start commit the repository does not have](https://github.com/Ishaan2053/night-audit/pull/98) · Ishaan2053/night-audit
+- `2026-12-21` [T100: Tirion knows which test tools are refused](https://github.com/Ishaan2053/night-audit/pull/97) · Ishaan2053/night-audit
+- `2026-12-21` [T99: The analyst reads coverage again](https://github.com/Ishaan2053/night-audit/pull/96) · Ishaan2053/night-audit
+- `2026-12-21` [test: kill surviving mutants from 03affa9](https://github.com/Ishaan2053/ufo/pull/6) · Ishaan2053/ufo
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
