@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-12-21` [T102: The timeout test does not depend on the machine's speed](https://github.com/Ishaan2053/night-audit/pull/99) · Ishaan2053/night-audit
-- `2026-12-21` [T101: Replay refuses a start commit the repository does not have](https://github.com/Ishaan2053/night-audit/pull/98) · Ishaan2053/night-audit
-- `2026-12-21` [T100: Tirion knows which test tools are refused](https://github.com/Ishaan2053/night-audit/pull/97) · Ishaan2053/night-audit
-- `2026-12-21` [T99: The analyst reads coverage again](https://github.com/Ishaan2053/night-audit/pull/96) · Ishaan2053/night-audit
-- `2026-12-21` [test: kill surviving mutants from 03affa9](https://github.com/Ishaan2053/ufo/pull/6) · Ishaan2053/ufo
+- `2026-12-22` [fix: SonarQube issues from 97bbc05](https://github.com/Ishaan2053/pathe/pull/13) · Ishaan2053/pathe
+- `2026-12-22` [test: kill surviving mutants from 97bbc05](https://github.com/Ishaan2053/pathe/pull/12) · Ishaan2053/pathe
+- `2026-12-22` [T108: The cleanup after a crash finds Tirion itself](https://github.com/Ishaan2053/night-audit/pull/105) · Ishaan2053/night-audit
+- `2026-12-22` [T107: Unfinished Tirion work is judged by our own checks](https://github.com/Ishaan2053/night-audit/pull/104) · Ishaan2053/night-audit
+- `2026-12-21` [test: kill surviving mutants from 9839c67](https://github.com/Ishaan2053/pathe/pull/11) · Ishaan2053/pathe
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
