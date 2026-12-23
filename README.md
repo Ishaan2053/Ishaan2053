@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
-- `2026-12-22` [fix: SonarQube issues from 97bbc05](https://github.com/Ishaan2053/pathe/pull/13) · Ishaan2053/pathe
-- `2026-12-22` [test: kill surviving mutants from 97bbc05](https://github.com/Ishaan2053/pathe/pull/12) · Ishaan2053/pathe
-- `2026-12-22` [T108: The cleanup after a crash finds Tirion itself](https://github.com/Ishaan2053/night-audit/pull/105) · Ishaan2053/night-audit
-- `2026-12-22` [T107: Unfinished Tirion work is judged by our own checks](https://github.com/Ishaan2053/night-audit/pull/104) · Ishaan2053/night-audit
-- `2026-12-21` [test: kill surviving mutants from 9839c67](https://github.com/Ishaan2053/pathe/pull/11) · Ishaan2053/pathe
+- `2026-12-22` [T117: The night's model and the wait for CI are settings](https://github.com/Ishaan2053/night-audit/pull/116) · Ishaan2053/night-audit
+- `2026-12-22` [T119: A morning report worth reading over coffee](https://github.com/Ishaan2053/night-audit/pull/115) · Ishaan2053/night-audit
+- `2026-12-22` [T118: Slack only when something needs you](https://github.com/Ishaan2053/night-audit/pull/114) · Ishaan2053/night-audit
+- `2026-12-22` [T116: Pull requests reach the right people](https://github.com/Ishaan2053/night-audit/pull/113) · Ishaan2053/night-audit
+- `2026-12-22` [T115: Teams choose which SonarQube issues are fixed](https://github.com/Ishaan2053/night-audit/pull/112) · Ishaan2053/night-audit
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
