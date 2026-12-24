@@ -60,11 +60,11 @@ ship    GCP · Vercel · GitHub Actions
 ### `$ git log --oneline -5`
 
 <!-- SHIPPED:START -->
+- `2026-12-23` [Shorter README with diagrams and badges, drills in CI, tagged releases](https://github.com/Ishaan2053/night-audit/pull/117) · Ishaan2053/night-audit
 - `2026-12-22` [T117: The night's model and the wait for CI are settings](https://github.com/Ishaan2053/night-audit/pull/116) · Ishaan2053/night-audit
 - `2026-12-22` [T119: A morning report worth reading over coffee](https://github.com/Ishaan2053/night-audit/pull/115) · Ishaan2053/night-audit
 - `2026-12-22` [T118: Slack only when something needs you](https://github.com/Ishaan2053/night-audit/pull/114) · Ishaan2053/night-audit
 - `2026-12-22` [T116: Pull requests reach the right people](https://github.com/Ishaan2053/night-audit/pull/113) · Ishaan2053/night-audit
-- `2026-12-22` [T115: Teams choose which SonarQube issues are fixed](https://github.com/Ishaan2053/night-audit/pull/112) · Ishaan2053/night-audit
 <!-- SHIPPED:END -->
 
 ### `$ ls ~/writing`
